@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agri-AI - Smart Farming Solutions</title>
+    <meta name="description" content="Empowering farmers with smart agriculture solutions. Disease detection, expert guidance, and agricultural marketplace." />
+    <meta name="author" content="AgroConnect" />
+    <link rel="icon" href="logo.png">
+    <meta property="og:title" content="AgroConnect - Smart Farming Solutions" />
+    <meta property="og:description" content="Empowering farmers with smart agriculture solutions. Disease detection, expert guidance, and agricultural marketplace." />
+    <meta property="og:type" content="website" />
+   
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@lovable_dev" />
+    
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- Firebase App (always required) -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+
+<script>
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyDwCLhunNAWZPVjB11-4cQMhHKSdXkmurA",
+  authDomain: "agri-app-f810b.firebaseapp.com",
+  projectId: "agri-app-f810b",
+  storageBucket: "agri-app-f810b.firebasestorage.app",
+  messagingSenderId: "632380537632",
+  appId: "1:632380537632:web:f492e95aded8d138467545",
+  measurementId: "G-Z0EM3QDB3S"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
+</script>
+
+  </body>
+</html>
